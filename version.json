@@ -1,6 +1,1 @@
-{
-  "version": "3.4.2",
-  "changelog": "自评写回历史三处一致;判断题对/错按钮+同义词;密钥移出包;答案提交后下发;题库清洗;UI排版全面修复",
-  "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk",
-  "force": true
-}
+{"version": "3.4.3", "changelog": "6组重复选项修复/设置项接行为/折叠块精简/死代码清理/开发脚本key清除", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": true}
