@@ -1,1 +1,1 @@
-{"version": "3.4.3", "changelog": "6组重复选项修复/设置项接行为/折叠块精简/死代码清理/开发脚本key清除", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": true}
+{"version": "3.4.4", "changelog": "修复更新回退:GitHub API实时读版本+数值比较+原生下载安装;残缺题清理;模拟考交卷判分", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
