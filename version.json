@@ -1,6 +1,6 @@
 {
-  "version": "3.4.1",
-  "changelog": "修复今日目标/注册合并吞记录/历史丢失/自评文案/下载源/versionCode;题库清洗683题;英语入口;UI与安全加固",
+  "version": "3.4.2",
+  "changelog": "自评写回历史三处一致;判断题对/错按钮+同义词;密钥移出包;答案提交后下发;题库清洗;UI排版全面修复",
   "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk",
   "force": true
 }
