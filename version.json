@@ -1,6 +1,6 @@
 {
   "version": "3.4.0",
-  "changelog": "注册进度合并/备份恢复/消息页/选项公式/判题修正",
-  "download": "https://raw.githubusercontent.com/dafeiyu-deepseek/spider-update/main/spider.apk",
+  "changelog": "注册进度合并/备份恢复/消息页/选项公式/判题修正/App内一键更新",
+  "download": "https://cdn.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk",
   "force": false
 }
