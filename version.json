@@ -1,1 +1,1 @@
-{"version": "3.5.0", "changelog": "改版:首页方法流为主体(30组方法卡/练3题);我的页方法本;消息三段式;全站弹窗✕;tab改学习/方法/AI/消息/我的", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
+{"version": "3.5.1", "changelog": "AI改为Cloudflare Worker代理(key在服务端不进包);固定接口/更新代理", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
