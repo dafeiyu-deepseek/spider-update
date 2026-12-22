@@ -1,1 +1,1 @@
-{"version": "3.4.5", "changelog": "图标去字只留图案;文件名改spider本途;修复13处逻辑问题(设置保key/导出恢复兼容/备份含收藏/跨题型误判/重复记账/换一批错题等)", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
+{"version": "3.5.0", "changelog": "改版:首页方法流为主体(30组方法卡/练3题);我的页方法本;消息三段式;全站弹窗✕;tab改学习/方法/AI/消息/我的", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
