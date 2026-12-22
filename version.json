@@ -1,1 +1,1 @@
-{"version": "3.4.4", "changelog": "修复更新回退:GitHub API实时读版本+数值比较+原生下载安装;残缺题清理;模拟考交卷判分", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
+{"version": "3.4.5", "changelog": "图标去字只留图案;文件名改spider本途;修复13处逻辑问题(设置保key/导出恢复兼容/备份含收藏/跨题型误判/重复记账/换一批错题等)", "download": "https://gcore.jsdelivr.net/gh/dafeiyu-deepseek/spider-update@main/spider.apk", "force": false}
